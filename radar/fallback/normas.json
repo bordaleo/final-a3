@@ -1,0 +1,413 @@
+{
+  "fonte": "ao vivo",
+  "coletado_em": "2026-11-30T14:41:54+00:00",
+  "palavras_chave": [
+    "embalagens plásticas",
+    "resíduos sólidos",
+    "logística reversa",
+    "plástico",
+    "embalagem",
+    "resíduos"
+  ],
+  "total": 40,
+  "por_ano": [
+    {
+      "ano": 2006,
+      "total": 1
+    },
+    {
+      "ano": 2012,
+      "total": 1
+    },
+    {
+      "ano": 2013,
+      "total": 1
+    },
+    {
+      "ano": 2015,
+      "total": 1
+    },
+    {
+      "ano": 2019,
+      "total": 1
+    },
+    {
+      "ano": 2021,
+      "total": 2
+    },
+    {
+      "ano": 2022,
+      "total": 2
+    },
+    {
+      "ano": 2023,
+      "total": 2
+    },
+    {
+      "ano": 2024,
+      "total": 2
+    },
+    {
+      "ano": 2025,
+      "total": 5
+    },
+    {
+      "ano": 2026,
+      "total": 22
+    }
+  ],
+  "recentes": [
+    {
+      "id": 2659237,
+      "identificacao": "PL 5956/2026",
+      "ementa": "Altera a Lei nº 9.294, de 15 de julho de 1996, para tornar obrigatória, nas embalagens de produtos fumígenos derivados do tabaco, advertência sanitária sobre os danos da exposição à fumaça e aos resíduos do tabaco à saúde dos animais domésticos.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659237"
+    },
+    {
+      "id": 2651325,
+      "identificacao": "PDL 1033/2026",
+      "ementa": "Aprova o texto do Protocolo de 1996 à Convenção sobre Prevenção da Poluição Marinha por Alijamento de Resíduos e Outras Matérias, de 1972, e das emendas adotadas por meio das Resoluções LP.1(1), de 2006, LP.3(4), de 2009, e LP.4(8), de 2013.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2651325"
+    },
+    {
+      "id": 2649364,
+      "identificacao": "PL 5682/2026",
+      "ementa": "Altera o Decreto-Lei nº 986, de 21 de outubro de 1969, e a Lei nº 8.078, de 11 de setembro de 1990, para aprimorar as regras de rotulagem, apresentação e comercialização de alimentos industrializados, a fim de ampliar a transparência ao consumidor e evitar indução a erro quanto à composição efetiva dos produtos.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649364"
+    },
+    {
+      "id": 2646594,
+      "identificacao": "PL 2132/2025",
+      "ementa": "Institui a Política Nacional de Circularidade das Baterias Veiculares (PNCBV).",
+      "ano": 2025,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646594"
+    },
+    {
+      "id": 2643807,
+      "identificacao": "PL 5082/2026",
+      "ementa": "Dispõe sobre a obrigatoriedade de dispersão e desagregação hídrica rápida para papéis higiênicos fabricados e comercializados no território nacional, altera a Lei 12.305, de 2 de agosto de 2010, e dá outras providências.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643807"
+    },
+    {
+      "id": 2643714,
+      "identificacao": "PL 5066/2026",
+      "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para instituir o Rótulo Digital Acessível e assegurar o acesso simplificado às informações de produtos por meio de tecnologia de código de resposta rápida, o QRCode.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643714"
+    },
+    {
+      "id": 2642394,
+      "identificacao": "PL 4960/2026",
+      "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para disciplinar a informação ao consumidor sobre a redução quantitativa de produtos comercializados no mercado nacional, e dá outras providências.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642394"
+    },
+    {
+      "id": 2641741,
+      "identificacao": "PL 4837/2026",
+      "ementa": "Altera o Decreto-Lei nº 986, de 21 de outubro de 1969, para dispor sobre a publicação, nos rótulos, embalagens e materiais publicitários dos alimentos, do percentual de fruta presente na composição, e das condições de uso de termos sobre a efetiva utilização de frutas no produto final.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641741"
+    },
+    {
+      "id": 2641449,
+      "identificacao": "PL 4745/2026",
+      "ementa": "Dispõe sobre a inserção de mensagens educativas de conscientização sobre proteção animal em embalagens de alimentos destinados a animais.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641449"
+    },
+    {
+      "id": 2641367,
+      "identificacao": "PL 4672/2026",
+      "ementa": "Dispõe sobre a obrigatoriedade de informação ao consumidor quando houver redução quantitativa ou qualitativa relevante na composição de produtos alimentícios comercializados sob mesma marca, apresentação ou identidade visual, e dá outras providências.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641367"
+    }
+  ],
+  "projetos": [
+    {
+      "id": 2659237,
+      "identificacao": "PL 5956/2026",
+      "ementa": "Altera a Lei nº 9.294, de 15 de julho de 1996, para tornar obrigatória, nas embalagens de produtos fumígenos derivados do tabaco, advertência sanitária sobre os danos da exposição à fumaça e aos resíduos do tabaco à saúde dos animais domésticos.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659237"
+    },
+    {
+      "id": 2651325,
+      "identificacao": "PDL 1033/2026",
+      "ementa": "Aprova o texto do Protocolo de 1996 à Convenção sobre Prevenção da Poluição Marinha por Alijamento de Resíduos e Outras Matérias, de 1972, e das emendas adotadas por meio das Resoluções LP.1(1), de 2006, LP.3(4), de 2009, e LP.4(8), de 2013.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2651325"
+    },
+    {
+      "id": 2649364,
+      "identificacao": "PL 5682/2026",
+      "ementa": "Altera o Decreto-Lei nº 986, de 21 de outubro de 1969, e a Lei nº 8.078, de 11 de setembro de 1990, para aprimorar as regras de rotulagem, apresentação e comercialização de alimentos industrializados, a fim de ampliar a transparência ao consumidor e evitar indução a erro quanto à composição efetiva dos produtos.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649364"
+    },
+    {
+      "id": 2646594,
+      "identificacao": "PL 2132/2025",
+      "ementa": "Institui a Política Nacional de Circularidade das Baterias Veiculares (PNCBV).",
+      "ano": 2025,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646594"
+    },
+    {
+      "id": 2643807,
+      "identificacao": "PL 5082/2026",
+      "ementa": "Dispõe sobre a obrigatoriedade de dispersão e desagregação hídrica rápida para papéis higiênicos fabricados e comercializados no território nacional, altera a Lei 12.305, de 2 de agosto de 2010, e dá outras providências.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643807"
+    },
+    {
+      "id": 2643714,
+      "identificacao": "PL 5066/2026",
+      "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para instituir o Rótulo Digital Acessível e assegurar o acesso simplificado às informações de produtos por meio de tecnologia de código de resposta rápida, o QRCode.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643714"
+    },
+    {
+      "id": 2642394,
+      "identificacao": "PL 4960/2026",
+      "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para disciplinar a informação ao consumidor sobre a redução quantitativa de produtos comercializados no mercado nacional, e dá outras providências.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642394"
+    },
+    {
+      "id": 2641741,
+      "identificacao": "PL 4837/2026",
+      "ementa": "Altera o Decreto-Lei nº 986, de 21 de outubro de 1969, para dispor sobre a publicação, nos rótulos, embalagens e materiais publicitários dos alimentos, do percentual de fruta presente na composição, e das condições de uso de termos sobre a efetiva utilização de frutas no produto final.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641741"
+    },
+    {
+      "id": 2641449,
+      "identificacao": "PL 4745/2026",
+      "ementa": "Dispõe sobre a inserção de mensagens educativas de conscientização sobre proteção animal em embalagens de alimentos destinados a animais.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641449"
+    },
+    {
+      "id": 2641367,
+      "identificacao": "PL 4672/2026",
+      "ementa": "Dispõe sobre a obrigatoriedade de informação ao consumidor quando houver redução quantitativa ou qualitativa relevante na composição de produtos alimentícios comercializados sob mesma marca, apresentação ou identidade visual, e dá outras providências.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641367"
+    },
+    {
+      "id": 2641180,
+      "identificacao": "PL 4492/2026",
+      "ementa": "Institui a Política Nacional de Incentivo à Reciclagem com Remuneração em Municípios Sem Escala Econômica – RECICLA BRASIL LOCAL, destinada ao fortalecimento da coleta seletiva, valorização do trabalho dos catadores, estruturação de cooperativas e viabilização econômica da reciclagem em pequenos municípios e localidades de baixa densidade produtiva.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641180"
+    },
+    {
+      "id": 2640873,
+      "identificacao": "PL 4193/2026",
+      "ementa": "Altera a Lei nº 12.305, de 2 de agosto de 2010 (Política Nacional de Resíduos Sólidos), para dispor sobre as diretrizes do Regime Especial de Revitalização de Áreas Órfãs e Contaminadas (Brownfields), e dá outras providências.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640873"
+    },
+    {
+      "id": 2640706,
+      "identificacao": "PL 4031/2026",
+      "ementa": "Altera a Lei nº 12.305, de 2 de agosto de 2010 (Política Nacional de Resíduos Sólidos), para estabelecer critérios de localização e operação de aterros sanitários.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640706"
+    },
+    {
+      "id": 2638925,
+      "identificacao": "PL 3637/2026",
+      "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor sobre a forma de apresentação do prazo de validade dos produtos.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638925"
+    },
+    {
+      "id": 2637380,
+      "identificacao": "PL 3488/2026",
+      "ementa": "Altera a Lei nº 12.305, de 2 de agosto de 2010, que institui a Política Nacional de Resíduos Sólidos, para estabelecer tratamento diferenciado às cooperativas e às associações de catadores de materiais reutilizáveis e recicláveis nos procedimentos de contratação dos serviços públicos de coleta seletiva, e atualizar remissão à legislação de licitações e contratos administrativos.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2637380"
+    },
+    {
+      "id": 2633251,
+      "identificacao": "PL 3171/2026",
+      "ementa": "Altera a Lei nº 6.198, de 26 de dezembro de 1974, para obrigar os fabricantes de produtos destinados à alimentação animal a inserir, em suas embalagens, orientações sobre como denunciar casos de maus-tratos contra animais.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2633251"
+    },
+    {
+      "id": 2629580,
+      "identificacao": "PL 2786/2026",
+      "ementa": "Dispõe sobre a obrigatoriedade de informação ambiental e implementação de pontos de coleta para descarte adequado de papel siliconado utilizado em figurinhas e álbuns oficias de eventos esportivos, culturais e colecionáveis.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2629580"
+    },
+    {
+      "id": 2628179,
+      "identificacao": "PL 2633/2026",
+      "ementa": "Dispõe sobre requisitos mínimos de segurança, integridade, inviolabilidade e rastreabilidade de embalagens de bebidas destiladas comercializadas em território nacional, com vistas à proteção da saúde pública, à defesa do consumidor, ao combate à adulteração, ao reenvase clandestino e ao comércio ilícito, asseguradas a neutralidade tecnológica, a livre concorrência e a proporcionalidade regulatória.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2628179"
+    },
+    {
+      "id": 2622436,
+      "identificacao": "PL 2238/2026",
+      "ementa": "Institui o Programa Nacional de Fiscalização Colaborativa de Resíduos Sólidos e dá outras providências.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2622436"
+    },
+    {
+      "id": 2614061,
+      "identificacao": "PL 1674/2026",
+      "ementa": "Dispõe sobre a logística reversa e conscientização pública para o descarte de agulhas e dispositivos perfurocortantes de uso medicamentoso domiciliar, e dá outras providências.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2614061"
+    },
+    {
+      "id": 2606907,
+      "identificacao": "PL 940/2026",
+      "ementa": "Institui o Programa Nacional de Desenvolvimento da Cacauicultura e do Chocolate Artesanal – PRONACCART; estabelece benefícios tributários federais para a cadeia produtiva do cacau; simplifica o licenciamento sanitário e ambiental para agroindústrias de cacau; cria o Fundo Nacional de Fomento à Cacauicultura; altera as Leis nºs 8.218/1991, 10.925/2004 e 12.865/2013; e dá outras providências.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2606907"
+    },
+    {
+      "id": 2604703,
+      "identificacao": "PL 753/2026",
+      "ementa": "Dispõe sobre a inclusão de painéis fotovoltaicos, baterias eletroquímicas e sistemas de armazenamento de energia no regime de logística reversa obrigatória da Lei nº 12.305, de 2 de agosto de 2010, e dá outras providências.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604703"
+    },
+    {
+      "id": 2604496,
+      "identificacao": "PL 738/2026",
+      "ementa": "Dispõe sobre a prorrogação excepcional de parcelas de operações de crédito rural em situações de impacto econômico significativo sobre cadeias produtivas agropecuárias, institui incentivos fiscais para o setor leiteiro, promove alterações na legislação tributária e regula o rótulo de produtos lácteos reconstituídos com leite em pó.",
+      "ano": 2026,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604496"
+    },
+    {
+      "id": 2599342,
+      "identificacao": "PL 6739/2025",
+      "ementa": "Institui a Lei da Logística Reversa Comunitária no Norte, estabelece mecanismos de inclusão produtiva de associações comunitárias, catadores e cooperativas indígenas e rurais na cadeia da logística reversa, cria instrumentos de remuneração por serviço ambiental e dá outras providências.",
+      "ano": 2025,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599342"
+    },
+    {
+      "id": 2583331,
+      "identificacao": "PL 5765/2025",
+      "ementa": "Altera a Lei nº 12.651, de 25 de maio de 2012 (Código Florestal), e a Lei nº 12.305, de 2 de agosto de 2010 (Política Nacional de Resíduos Sólidos), para estabelecer distâncias mínimas de proteção em relação às Áreas de Preservação Permanente (APP) na implantação de aterros sanitários e infraestruturas correlatas do serviço público de limpeza urbana e manejo de resíduos sólidos, bem como para reforçar os requisitos de transparência e licenciamento ambiental em áreas urbanas consolidadas.",
+      "ano": 2025,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2583331"
+    },
+    {
+      "id": 2523715,
+      "identificacao": "PL 2791/2025",
+      "ementa": "Altera a Lei nº 12.305, de 2 de agosto de 2010 (Política Nacional de Resíduos Sólidos), para minimizar impactos dos resíduos sobre a fauna silvestre.",
+      "ano": 2025,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2523715"
+    },
+    {
+      "id": 2494487,
+      "identificacao": "PLP 80/2025",
+      "ementa": "Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para incluir sardinha em lata na lista de produtos destinados à alimentação humana submetidos à redução a zero das alíquotas do IBS e da CBS.",
+      "ano": 2025,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2494487"
+    },
+    {
+      "id": 2462535,
+      "identificacao": "PL 3956/2024",
+      "ementa": "Dispõe sobre a obrigatoriedade de as embalagens de produtos para consumo apresentarem imagens que correspondam fielmente ao tamanho real do produto no interior, e dá outras providências.",
+      "ano": 2024,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462535"
+    },
+    {
+      "id": 2424786,
+      "identificacao": "PL 1105/2024",
+      "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990, para assegurar aos consumidores informação clara e visível na hipótese de alteração quantitativa de produtos embalados expostos à venda.",
+      "ano": 2024,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2424786"
+    },
+    {
+      "id": 2408625,
+      "identificacao": "PL 5803/2023",
+      "ementa": "Proíbe a fabricação de sacos de cimento com peso superior a 25 (vinte e cinco) quilogramas e dá outras providências.",
+      "ano": 2023,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2408625"
+    },
+    {
+      "id": 2398549,
+      "identificacao": "PL 5124/2023",
+      "ementa": "Dispõe sobre a proibição de reuso e o correto descarte de embalagens de tintas imobiliárias e produtos correlatos em todo o território nacional afim de proteger a saúde humana e animal.",
+      "ano": 2023,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2398549"
+    },
+    {
+      "id": 2339731,
+      "identificacao": "PL 2866/2022",
+      "ementa": "Dispõe sobre a obrigatoriedade de medicamentos, alimentos, materiais de limpeza, produtos cosméticos e etiquetas de peças de vestuário a utilizar a escrita “braille” nas embalagens, ou descrição dos objetos.",
+      "ano": 2022,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2339731"
+    },
+    {
+      "id": 2317473,
+      "identificacao": "PL 505/2022",
+      "ementa": "Dispõe sobre a instituição do Programa nacional de Incentivo à Compostagem de Resíduos Orgânicos escolar em todas as escolas da rede pública de ensino do país.",
+      "ano": 2022,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2317473"
+    },
+    {
+      "id": 2309058,
+      "identificacao": "PL 4189/2021",
+      "ementa": "Cria a Zona Franca da Castanha de Caju e da Cajuína, nas condições que especifica.",
+      "ano": 2021,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2309058"
+    },
+    {
+      "id": 2270917,
+      "identificacao": "PL 600/2021",
+      "ementa": "Altera o Decreto-Lei nº 986, de 21 de outubro de 1969, para proibir o uso de grampos galvanizados nas embalagens de produtos alimentícios.",
+      "ano": 2021,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2270917"
+    },
+    {
+      "id": 2216555,
+      "identificacao": "PL 4617/2019",
+      "ementa": "Estabelece percentual mínimo de cacau nos chocolates e torna obrigatória a informação sobre o teor de cacau nos rótulos, embalagens e peças publicitárias desses produtos, nacionais e importados, comercializados no Brasil.",
+      "ano": 2019,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2216555"
+    },
+    {
+      "id": 1280773,
+      "identificacao": "PL 1666/2015",
+      "ementa": "Altera a Lei nº 9.972, de 25 de maio de 2000, para dispensar da obrigatoriedade de classificação os produtos vegetais, subprodutos e resíduos de valor econômico adquiridos pelo Poder Público ao amparo do Programa de Aquisição de Alimentos (PAA) ou do Programa Nacional de Alimentação Escolar (PNAE).",
+      "ano": 2015,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1280773"
+    },
+    {
+      "id": 573290,
+      "identificacao": "PL 5422/2013",
+      "ementa": "Acrescenta §§ 9º e 10 ao art. 15 da Lei nº 8.666, de 21 de junho de 1993, para determinar que, nas compras de medicamentos e produtos para a saúde destinados ao Sistema Unico de Saúde (SUS), os bens adquiridos estejam identificados de forma a impedir desvios e comercialização indevida.",
+      "ano": 2013,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=573290"
+    },
+    {
+      "id": 546590,
+      "identificacao": "PL 3988/2012",
+      "ementa": "Dispõe sobre a obrigatoriedade de informação, nos rótulos das embalagens de pescado congelado glaciado comercializado no Brasil, do peso líquido e do peso desglaciado do produto.",
+      "ano": 2012,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=546590"
+    },
+    {
+      "id": 312530,
+      "identificacao": "PL 6554/2006",
+      "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990, que dispõe sobre o Código do Consumidor, e dá outras providências",
+      "ano": 2006,
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=312530"
+    }
+  ]
+}

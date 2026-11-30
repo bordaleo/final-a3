@@ -1,0 +1,192 @@
+{
+  "fonte": "ao vivo",
+  "coletado_em": "2026-11-30T14:42:18+00:00",
+  "provedor": "Google Notícias (RSS)",
+  "consulta": "embalagens plásticas supermercado; sacolas plásticas supermercados; logística reversa embalagens varejo; ... (Google Notícias)",
+  "periodo": "60days",
+  "tom_medio": null,
+  "variacao_volume": null,
+  "pct_negativo": null,
+  "limiar_tom_negativo": null,
+  "unidade_volume": "manchetes por semana",
+  "serie": [
+    {
+      "data": "2026-10-06T00:00:00",
+      "volume": 3
+    },
+    {
+      "data": "2026-10-13T00:00:00",
+      "volume": 4
+    },
+    {
+      "data": "2026-10-20T00:00:00",
+      "volume": 0
+    },
+    {
+      "data": "2026-10-27T00:00:00",
+      "volume": 2
+    },
+    {
+      "data": "2026-11-03T00:00:00",
+      "volume": 3
+    },
+    {
+      "data": "2026-11-10T00:00:00",
+      "volume": 5
+    },
+    {
+      "data": "2026-11-17T00:00:00",
+      "volume": 5
+    },
+    {
+      "data": "2026-11-24T00:00:00",
+      "volume": 1
+    }
+  ],
+  "noticias": [
+    {
+      "titulo": "Em 2017, cientistas prenderam 100 lagartas em uma sacola de supermercado: elas levaram 40 minutos para virar a indústria da reciclagem de cabeça para baixo",
+      "dominio": "terra.com.br",
+      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQclRrdlJMbHpjZGtRM29mNm9QWnhNRlYtOGw3YVlpdmhVZ3UtZFk3cHFWWV9zRFpzdEE5TzB2Y2pOd2duVmlvLVpzWFh5LWhoTGc1VlZMQXRDSjczUm9MYXZJZ0lHaGtnSDFLbWdRNHBCaUNIbkZ1clY4OFY2X3lkclZXN3loZlFCMjVHZGFIN1QxUm9NUmRmdFl3QXpjVUJCeWVEc0tHLXNnTzlNaGxjbmdHVlpGT0VYVkFKWnBrN1ZrQ3Q0bS1CYlhhM1pjR21jTTdJNm16YmdPQTRpaGhKMGcwZmo5ZWV5RWxmNHQ0SkpiT0xsTWNpeVdpTUlPeTRiY21pTHRDaF9CZmNZaDZGOElhZG5tUm96SXpzVXZnRHk3SEpCX2t0LVQtQ09IY0FvT0pOS1JLMF9USXFncy1DQlNrOFAtWGVtcGxRMTdB?oc=5",
+      "data": "2026-11-26T18:09:00"
+    },
+    {
+      "titulo": "Semasa e CDL lançam iniciativa que transforma embalagem de supermercado em incentivo à reciclagem em Lages",
+      "dominio": "revistaexpressiva.com.br",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPakw1OXJNZzNVRTYxQy0wcDhuYnZ5Vk5BczVOVWlKcTBYNEw1Um9YRGI3VlppS190bGpuR1VielZJY1N2TV9sanhBbkxvNl9RdTNVblNUV29mS3hEdGJra1p2TGNIdHI3bFY1RnFRdmlGWnEzY2wwMG9BSGFQblVjZWdvV04tc2g0d21OV3pHMmxyeHFLeW9CUDBXRG1XQ1NJZE90NVRZb3hjREcyMmw4amd5ZmthR2pGeVdQNDFpcnhDTUhwNW9KRU1qS3B5UVZYNWh0NzBQVQ?oc=5",
+      "data": "2026-11-18T15:59:50"
+    },
+    {
+      "titulo": "SACOLA AZUL: supermercados aderem ao Recicla+Lages",
+      "dominio": "miltonbarao.com.br",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TM1FpazA0dWtmbFY3dUg5YWRrV1MzVEhyTXhBYjFybnNLUTVPZFhwZWVzR0JBSWt0dmVCdUJVWE9TMnB4MzVIUS1LWlNpejlDempIVl9rdkNjMFkyZHh5dGhDWWM?oc=5",
+      "data": "2026-11-18T15:53:17"
+    },
+    {
+      "titulo": "Sacola Azul: Semasa e CDL lançam iniciativa que transforma embalagem de supermercado em incentivo à reciclagem em Lages",
+      "dominio": "lages.sc.gov.br",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPa25qdTlTSlB0UzBvc0phRHFzelYzVG5NVjk4ZEFjVmxEemFTbTlzMWpXcDZrcDZqSEk0akRHb1NlNnhKQUttYlMyek11ZWRxU1owQVExTGl2bFRINkJheERSdzNCMjVmaXpjX1NjREN0LU1QdXlnaTJQaEt4dnZmMW50aElySG1pbkxLbFRFb2MxSzFWMVpVMmcyUUxhc0JOYWJsVXhkMzl6SmVWMnlpX2w0eXhOWlVLRXlCS1pkd0pEQWVfVGtrVEozRWxhVGpUQzFyTXR2WTVGekcwdEtadFBiX2o5ZGxVRzIxdFR6NXBETTBzZ3hNLTVULXZoWlgt?oc=5",
+      "data": "2026-11-18T08:00:00"
+    },
+    {
+      "titulo": "Incentivar o uso de embalagens ecologicamente corretas no sistema de distribuição.",
+      "dominio": "vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNDlJSUdlY1pEbm9jR0tWcW9lMWNmd0ZFanYtOTFXWXhsU0RWblNNdjJQdk1KdzNGMWlJeFBOQVROdVVwbDZjOXRpS2FfWmRSM21MWDBBN2UtVXQzaTVSU1FxcnhLckM2UDJXSjYtS3FlZkZWRllJVG44SjdZaHBQbWtBeUNNNzFrM3M5RzdTSUNocGhNSEpHanFBQTk0QkdRaGc0Nw?oc=5",
+      "data": "2026-11-18T08:00:00"
+    },
+    {
+      "titulo": "Novo projeto em Salvador quer proibir cobrança por sacolas em supermercados e lojas",
+      "dominio": "faroldabahia.com.br",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNXF2ZW03OXJDZUp4VHljMzVWTEg3NkJHblphQlhqYlhEQTJJa2VhOVhHRlV3V2xEWHk4N1ZLTGZTUHJBaVI0UFg1cmMySlRPcjdmZllRcFo4VU5tZGNaSDdYeEdTM25SRER4OTJQbEtMRmhPaTVZdG9NNlVHVHk1U0VRcldZNk5zaGhSRS1Qczluc1VGa25aSVhJbEhQRGZ2WFVORVpHWG5xbXJfV0U5Ym5HbkZNSkJWVk9MMFRnV2M?oc=5",
+      "data": "2026-11-16T20:08:19"
+    },
+    {
+      "titulo": "Sacolas plásticas em Salvador podem voltar a ser gratuitas com novo projeto de lei",
+      "dominio": "aratuon.com.br",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY3FQYVVmWURmOUR4OUtYX2JDSXgyR2VJd3cwMFVSTl9MTENvcU1KMTk4S2RQV2xJS3FzYmRIRVRkb2t1Wk1iMXRKZTIxaG9JMThXTkJWOGVWXzFUSzlpWWJtVUVTR1NxWmx4RlJYUGRkVFlfU0d4RVBfYklfd3NRYUpMNkYyU3NCR2VPek1uZzBuTlJjY0FLRFdTVUxFNWdKTm15bmJ2ZG9SLWlzTWN3?oc=5",
+      "data": "2026-11-16T08:00:00"
+    },
+    {
+      "titulo": "Supermercados de Salvador podem ser proibidos cobrar por sacolas plásticas",
+      "dominio": "bnews.com.br",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU0s3cnRUbW5TQ3FzeU44Y0pjU2NuaWptYkdLVlJxUW51amEtS0lJTk1TWllMWHJWWWhTeUVmN3ZFOWtORUs2bUF2ZWtwRnI5VjFPdkk4T19SMUtKMW5TMU05N0syZHdHRmUyS0JIVVhXeElZUTF2TUhBS01yb2NUTkVaejgwbWVyVmc3N0k0czA0QWxXYVBGbjdsWWhyZ2Ywbml5ZGZBYzhTWnhJeC1lcVk2aTlzYzRNQnlHTFJKa9IBxAFBVV95cUxNQXBxMjZWU1dTa0VwYjZCd0lXUllXRVJ6NGY1THEtRUpWdVJ0X1hBYU1kNHJJZzFGemFtQ0IwSHVQdmNVWmNlMWJ3X1FpOF9JdGpTVTlUaE8xbU1qekJBS0VXbmtwOXI4ZEtaT3RnSnhoMHgtdWlxUHlVOEV1eGJFYTRPYngwZXRnbjdIR0dJeWVlTDBZdDlGVGlmLUlzN1FBR1NLTDU1czR2VTZuQVM1SUVBZ0piSDdUdUNCZFdxYmhKQTNj?oc=5",
+      "data": "2026-11-16T08:00:00"
+    },
+    {
+      "titulo": "Salvador pode acabar com cobrança por sacolas em supermercados e lojas",
+      "dominio": "atarde.com.br",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRWxtSFlybjZzbG1MVHdDTTRfb3hyRUF3cHQ4Ulg2d2dsS3BPQ2UtMnZDaTNpLUlENW02RWNvZUpRQUhVOENEc2k4blFIT3Z6RFZjR2lRWldMNnA0YlJaanJZLWc5WDV2NXRqdkVzam1XZ1ROVWNYUmo1MXh5Qk9IOVVfRlhKUDY5QTkyRU5TN1JBb3ZtQU1MSTd1VnBhYWlycFk0c0NCUlBmOFJYVkHSAbYBQVVfeXFMTkN4ako2eXBhTndrYk96WHJoTlBMRFowZ2dJZW9EVGhhMFJ0c2pnb1pNRHViaWtNaS1RMWJHcGlkc0hBSWxtSjN1d1REc1lBaWdQRWpRTDVqcnhKeHNsUUwybW1yR0lRU0cxajZwc1BWVl80d0x1WlNwclphV0gwRFAtdHpSMXNQdE1zY0RNaGp5WUx1ZVduc2FEenRkdXFleS1fWmw4a1NUNlNJMUFZWFBnQjZERkE?oc=5",
+      "data": "2026-11-16T08:00:00"
+    },
+    {
+      "titulo": "STF mantém cobrança de sacolas plásticas em supermercados de Salvador",
+      "dominio": "faroldabahia.com.br",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMTI1WlNBU1Vtc1RENHNxVFBYZzZzZEFZeVY1TVlFVnJKb21pZWZMTDF6LW41eDdmNjdJMjVoVjUtWDVtX2lXVWJxVnl1Q3JoSWhERFNBNkpNU3FRZFRxZWVfQW1INTJIbnREbTFPSHpSQTFqcFFGaEdycmJ1bWVwZ1JvSHFmYURTdUd2ejRiaDFIVlAtcl9rNVN1UDVleTNyN2pHcU1hNzF4UUFoemc?oc=5",
+      "data": "2026-11-11T08:00:00"
+    },
+    {
+      "titulo": "STF rejeita recurso sobre gratuidade de sacolas plásticas em Salvador",
+      "dominio": "atarde.com.br",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT09OazNFU1pyYWdjZjhjc3RvUFJCaC1LbUZ5OXpqNlB5UjlDeTFBNC02LUVLbEk3azNnVkpqZnpEa0U3WVAzQWtXLU9vSnRmcy1maVJVN0NhRGpwMFByUzl6WXZMaUhTY3p3a2RzSEpNOWFiRFA3eFo2ekFqbjdpQXE1Y3dQRUVLdmUwbUpVUjR3MUFuVjc0a2RidzdJODVNNUVNWFZvQWhpemp20gG0AUFVX3lxTE1qMUR6Ty1qRG1QX3JYemJWVFlVV3piZWtUWmg4bjN3SHZEODdQMl83UXJxaHl1RlpqY24tZlJ2a0NKVmF5eHRpZ2h3eWFyOUIxMzFySzN1M1czWldZTEF2Z1phRnlxQk9vLUNqdnM0cW1DWWNIN3dJcU1CejZmeUNWRHFmZ3NnMTEwWFdEZlBpYVBVUl9CTGJ4WHhpTnR0dkNZZVUtdWVxYkQtZXhJSTJTSHFjRA?oc=5",
+      "data": "2026-11-11T08:00:00"
+    },
+    {
+      "titulo": "Cobrança de sacolas em Maricá é permitida? Entenda",
+      "dominio": "lsmnoticias.com.br",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOXA0eEdHR2t2NGdITmdTN2g2LTdfTVN3R3F2aGx4WnRMMlJ4UmNxbmFWZGpCQmM0NUVKZWs3aTAySGw5eDdKQmdLVkc1ZVZ3b25ack9kOHZpNmxiRWduMUE4YkwzbHJUWld1eTd3QkdTRVk3N0h5eS0tOEFUYVh1UXY3Q0JKdFdVZUZDRlFqeVF4SGM3akdoczhqaWJQZmpXS056RWJhTERNNHRRQXR1Xw?oc=5",
+      "data": "2026-11-09T08:00:00"
+    },
+    {
+      "titulo": "Além das sacolinhas, outras embalagens de plástico encontradas nos mercados também poluem",
+      "dominio": "tvgazeta.com.br",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY2R4NXB1X1A1SDREYml1aHhZSWNIRkY4ejFRQVdzcHhwQ3JsRnVtVFEzNlB6ZUplVlBzVWc0OWpONGJFZWpnNFZ5UW93M3hXTE5ESGFWN19oa1Z1aFM1WkhoVWxPMVBnZEZfQWM5WHpraUptRm03SWM2SmR5RG5sdEZWQWxiZUJra3JPa0VCa3VZU1RhR1JLT2pRdDhZVmN0QmRKS2EtanYyeHlrTHNKOG9RNllmWHF3bU1CXw?oc=5",
+      "data": "2026-11-05T12:40:06"
+    },
+    {
+      "titulo": "Sampaio Reciclagem: cinco anos no varejo de artigos para a casa",
+      "dominio": "plural.jor.br",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTMWJFQ25XN2VsTmlyczk2blh6UjRZTklwM0xHZmVVVDN2cnhLME5ROWVwSTZXSUdERVY4MnByZllnVTNjMDRxS0xnREFVZDJjcFIyeWdzMk5zRFRfek90cU1mRmw0aVlvd1VLQmx6Zw?oc=5",
+      "data": "2026-11-04T08:00:00"
+    },
+    {
+      "titulo": "Segundo a psicologia, quem acumula sacolas de supermercado dentro de outra sacola pode não estar apenas evitando desperdícios, mas valorizando a utilidade das pequenas coisas",
+      "dominio": "tupi.fm",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQWUZibE05bno2UjlVdDhpcVJnd080cWhDb2VaNXpSZDZ5RVFpcDkxTEw1V0p6aUE3MUlhbDRhMmpjSU13a0l5S3ZHZnZSX3dZR1UyZVF4a0FTdldrNVFwdHhwbXNSYUV1OVUwazBQenlINzVCd2VIM0VsQ0ZqNDFtRG0xYWluRV9qTVNHaFFzOWlGSldHZ3NDc29KZUFfLXlESWRVU1pBRzM5aGs0bGZWdWpWalQ0a3dfZ1dwdUlFYXBibmpkemxkY3JSa096SkxJdDk3RGNJWElISU1qVWRkTnY0SnZGUVQwSE5WdXdOV1lfNWk0TUd3MHh6RFd6aFRjM29aVW9GcDlVWmNRRVp3Yjk1Y2s5b2t6dDJFS3RoRlV3aGhBMUQtdHVDY2p2WldRSEE?oc=5",
+      "data": "2026-11-02T08:00:00"
+    },
+    {
+      "titulo": "Antes de jogar a embalagem fora, veja a transformação simples",
+      "dominio": "revistaoeste.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWnVxR2V1WkJxZXJwVkxibFY0b2dTR25BenRfM3QybVZxdklabk5PMGJ3VEFYMTVGVUFJTUpPVGJ0S1VCSm5Rb05ReDRybm5Wckp0c19jczVUbnV5RXlBTklXX3BEM3hIVDVQeThsQXJuSDRoMi1OSjE1aHlBUUxEc255MjI4Vnl6b1l6eFR1Y1VWU2Rwb1BEWHpFY0YzZw?oc=5",
+      "data": "2026-10-28T07:00:00"
+    },
+    {
+      "titulo": "STF marca julgamento sobre gratuidade de sacolas plásticas em Salvador",
+      "dominio": "atarde.com.br",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY2RhM3BadjBtMTRrNkpIZ2dyck5JVEh1U1dYRkJxM1daMTQ3R3JOVF96Q1h5QjM1NEV1akZQQkNPWlF1SE8xelhkVHk0dnBkZENJTDcxUVVXS0FyYjlHR1l5TnlNNlpEVG5KcVpEZkZ2UzlURi05cUVOR1UtUDFiZ1VYNDJhZnd5eXprc3dPMW42V29zVDQxX0xBMkZNckstQ0Roa0F0SlhXZzVyOFHSAbYBQVVfeXFMUGEwVTNaMWdjTHpDTXlvTVlCcFRRNW5OWUJab1dNVWsya0RTRzFUSFNBWHZVN1RScEVtR1RIY1YyNkFRTk5jNHBySGFKUkFtaGJKeHZkMUlHQS1RQmhlVmZCM3RNN2hBa1ljU1VCU1ZpZjlSR3BHOFdKNDdOWHk2V2NRZFdTZXNXQ0h4WnV6bHdXdUFFZUpmWVV2eGNGcnZUVHZGTzAzbWVhRHFQOGNOUThScGxFU3c?oc=5",
+      "data": "2026-10-19T07:00:00"
+    },
+    {
+      "titulo": "Natura amplia programa de logística reversa para mais de mil lojas no Brasil",
+      "dominio": "adnews.com.br",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWG5ydk1GOVpZdXJVZlJSWHlZOVJwOGgxdnlMcmFNUFFnSDZYYmhkbEh2a04wMTNRcVJvcHRZcFp4Xzk1VGNzLUctVDdOTzJQbjJBOWFpdkE3RDNGNEd1UlBpWmQxWVRXb3FnTTZtTGRuZUxjZEY5MWpYLXdKTUw3WHdFV1BTVlFfT1ZXTlNxZjd6RnAyN014azFVUU5TOHcyYTE5VGh3?oc=5",
+      "data": "2026-10-16T07:00:00"
+    },
+    {
+      "titulo": "As festas de fim de ano estão próximas e, para o varejo alimentar, o momento de se preparar já começou. A partir de setembro, a categoria de embalagens e descartáveis entra em um período de pré-sazonalidade e exige atenção dos supermercadistas, esp",
+      "dominio": "instagram.com",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3THlReE1ISThWSzdPQUVUQi0zODF3X25GclRyZGd2VkhBZXhkWjAtdE5Hb1lBcjZncWQtVVdFQU5UVGUxeDQtT2toemdyem9wN1E?oc=5",
+      "data": "2026-10-13T07:00:00"
+    },
+    {
+      "titulo": "“Atrapalhante do mês”: Gato adotado assume posto no caixa de mercado e retirada de sacolas vira 'missão impossível'",
+      "dominio": "amomeupet.org",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSTJJNnRULUR4WV9XODBodERmSUNDZjdVUldIaFM3SVVtNUwySDJmaEQ0ZlFPcUVEX0x0LVhCclVfNkdEZ29ISG5BWlJYNmJ2NGhwdWhQM08zWDczcWYyM2x1eUlienJ2d0dsRmxTUjhPTXVsbHF1cVVEZEVxS1FCQ19EOG9ZX2lIYU5YLTNTV1ZnUUhOVXowWGFDNHNNWUQ5QzgxbHlSVW9QYXdjVzJyWm5HWEpxVERPTWNjdzd2U3JELXNiQ280bURXbEhtNTZWbDdXTmtuNmk4YVZPX1h2MTA4ZXFUd9IB6wFBVV95cUxPZ09kT1IzdFZncXdjRkI0STI1c0puQzUxMWYzNTFBQkh0QS0xczVCV0I0Yk9Dck15U1AxSXczVFY0RTNNanlhTGd1ZFM5VlhIaFlWYXcwUUM1VDZuSDRXU2FFNTdSYVBJYm5GQVZ1VU9zdDR6ZHNpNHVEOHM5Y0NNSTlta09ORTQ2MzRyRTdUT3pfNzByUkZsMmc3azl0dEs1SmVMV2hIZHoyc2dpTmpYU2RJRjFwLXVuS2xMTmxDUFhMSV9pcDRlV05OMUVHNmE0Vm1sYjFwb1VvVlBRUW9NemNFRU1ScDVWb200?oc=5",
+      "data": "2026-10-13T07:00:00"
+    },
+    {
+      "titulo": "Em 2003, só 2,5% das embalagens de requeijão eram de plástico, segundo pesquisa citada pela Gazeta do Povo, e hoje um jogo de 7 copos da Nestlé com Turma da Mônica e Disney está anunciado por R$ 260 no Enjoei",
+      "dominio": "correiobraziliense.com.br",
+      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNTnFKNkNvX0djWjBkQTBMcWZuSmdiUFJMVmdESHpjcGdpYVVfNldoQnR1V0RmTlNadUxONWFyUDFub1oyTVdRQzZQTGNNaURoLWtpLW4wcV8xVGY0bHBXZWNzSE5ybHM3S0Zlam1ubkxjUTAtWDl2dll5YnlaMGJTc2tpY1RSMUI0eGw2SUhrN0xoWTAwaE9RQUtHMVNveUw0anNXS3NLX3p0aGhHNV9ZRm1wSmE3RE42TTltWThsX3hkcnVqblQ2c3FlTkN5a0FaRTlRREZyZ0VjTE0zeFZDWFpLWUpWV1NqTHB1VFlvc0RLQW9KZUV1aUNGUHg3R2ZwN0k0Z19zZDhkRVZMRFFQV0tkN2VVak0tT0dlVUhhX3ZSQlZCdUpXZGR2R1Z1VmYyN1RVSl91aUF0dXIwR1hIaXkxcVZsdEd3TXpPNzJpSVd0UzdBOXpJVXNlN3hFbW8?oc=5",
+      "data": "2026-10-09T07:00:00"
+    },
+    {
+      "titulo": "A embalagem flexível é vilã ou aliada da sustentabilidade?",
+      "dominio": "ciclovivo.com.br",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTUMwdkNIQkhuUS1hdkFIblpxaHNVdXFkcXZNOWpxeDh1R0JXblFyWEhnOWcwRDd2RjNNdFRiMWpiNG5Hb0dkcVRTMFJhUGRENi1CRHpSZmJ0RHNKWWw3NkFIdi1QQVY3QkhXRjB1Z0p6UUQ3Qm1nakx2TFFCTWFSWnFqMDY3OXlJb2pHamdwRmpDQXZNWVJockhR0gGfAUFVX3lxTE1mY2h1cHZ2VnVHVjlwY3piLVhzNV8xVU93bDBBNzFRSTdobFNHQ1BBSDNaaHZseEh1LTFKdk5iTDR2MVlUN2dsTlJkQXh0dno2dkxNVnpKMnctQzY0MHpvM0Y0czROWEJNRzQ4YS1fNERPTmtEczhRRkdkNlpJSUxQdkVncXY2YlF0ZktfamNhVGV2QXZkRE9pSjJ1a0FWdw?oc=5",
+      "data": "2026-10-08T07:00:00"
+    },
+    {
+      "titulo": "Logística reversa sai da operação e entra na estratégia do varejo; entenda",
+      "dominio": "mercadoeconsumo.com.br",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMkZWUzd4Y3kxMld4eXFVbGtRU0FZQ2dxbEdDbHNuMTJBTEY3ZXNMdDdMQ2hxNjM1Wl9XNHpiN1JrYkF3a19ZRjVYdFdfWE1PeVhiVFdVbTNnM0lkTGdiejlNLVd6MGFzWkE2VFU5ZGdpbDNORWhkMzFXUzFuZ1pMOGZOQ1JDX1haUzhYRU1EaFdQdWRIWElqblo3eFk1VWZGd3hOa1AzMndITEVyLXJTb0dIYmxxOXViRkVPX1dEMnpQazNwN1dvT05zOE9oQdIB0wFBVV95cUxOenR3cWtvQ2RGS0tsRTJveWhfSFVIbWdaaG5oZVFDUVhJQ2VrekFpLVdYOTRCYXU1cW05cnJRTk5RU2hILVNpVFVvcHY2U2dnYl9ZeFlDYlVsNThmdkVnV1lHcERfRWZ1U1Atci1weXg0Tk9nQ2RlazVDUGZUazZPazhsWTFDdml0cVdXbGtyTHA0QjlSWWVpZUdLNlZZckRkLTJndlFEMkFnekRMMUh5UHNfZ2RFUU5VdWd4X3J3Ulk2bFU3ckw3TGZCclotTlYxZDBB?oc=5",
+      "data": "2026-10-07T07:00:00"
+    },
+    {
+      "titulo": "Incêndio atinge fábrica de embalagens e área de reciclagem em Sobral",
+      "dominio": "gcmais.com.br",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc3Y4UmRQTHJHelAyM1pkRnFLTHRsa1l0T0lzSDAyTlJxeTdrb2dvRUFrd0lNWTNwU0NSa1hfaHB1ZnYyMDdWbkRfU25uUWdOQXJUWldRd0xJMzNZV0Z4Rlh6ZTZKSGFWdHpMeklhR1BRZk01MkZYUE5UbFdKOTFsdnZLS09zVEJrMERhX3JVQ2VJSVBfSnVsd1R6dUNwdmRZXzc3VHNsd1cwY2xnTm1R?oc=5",
+      "data": "2026-10-05T07:00:00"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "fonte": "ao vivo",
-  "coletado_em": "2026-11-30T14:42:18+00:00",
+  "coletado_em": "2026-11-30T15:22:39+00:00",
   "provedor": "Google Notícias (RSS)",
   "consulta": "embalagens plásticas supermercado; sacolas plásticas supermercados; logística reversa embalagens varejo; ... (Google Notícias)",
   "periodo": "60days",
@@ -12,11 +12,11 @@
   "serie": [
     {
       "data": "2026-10-06T00:00:00",
-      "volume": 3
+      "volume": 2
     },
     {
       "data": "2026-10-13T00:00:00",
-      "volume": 4
+      "volume": 3
     },
     {
       "data": "2026-10-20T00:00:00",
@@ -28,19 +28,19 @@
     },
     {
       "data": "2026-11-03T00:00:00",
-      "volume": 3
+      "volume": 5
     },
     {
       "data": "2026-11-10T00:00:00",
-      "volume": 5
+      "volume": 6
     },
     {
       "data": "2026-11-17T00:00:00",
-      "volume": 5
+      "volume": 7
     },
     {
       "data": "2026-11-24T00:00:00",
-      "volume": 1
+      "volume": 2
     }
   ],
   "noticias": [
@@ -49,6 +49,12 @@
       "dominio": "terra.com.br",
       "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQclRrdlJMbHpjZGtRM29mNm9QWnhNRlYtOGw3YVlpdmhVZ3UtZFk3cHFWWV9zRFpzdEE5TzB2Y2pOd2duVmlvLVpzWFh5LWhoTGc1VlZMQXRDSjczUm9MYXZJZ0lHaGtnSDFLbWdRNHBCaUNIbkZ1clY4OFY2X3lkclZXN3loZlFCMjVHZGFIN1QxUm9NUmRmdFl3QXpjVUJCeWVEc0tHLXNnTzlNaGxjbmdHVlpGT0VYVkFKWnBrN1ZrQ3Q0bS1CYlhhM1pjR21jTTdJNm16YmdPQTRpaGhKMGcwZmo5ZWV5RWxmNHQ0SkpiT0xsTWNpeVdpTUlPeTRiY21pTHRDaF9CZmNZaDZGOElhZG5tUm96SXpzVXZnRHk3SEpCX2t0LVQtQ09IY0FvT0pOS1JLMF9USXFncy1DQlNrOFAtWGVtcGxRMTdB?oc=5",
       "data": "2026-11-26T18:09:00"
+    },
+    {
+      "titulo": "CCT aprova proibição de embalagens plásticas em livros; texto vai à CMA",
+      "dominio": "www12.senado.leg.br",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNW9LUlNRZHBXOTh0REM1bkx2RGYzZDVRYXZyRDlkS1pwSkNTbC1TZkVkbXh5a2xNQ3h2enMxZFdNdDJVUTcxU0RnVlZ3SjY4MHNWcEl5VmoyUVByRG5CWHlGbFExU3JpOFB4RW5hdVpIZkZKNWFPdURaVUIxVUVFdGZZLWFCam11ZXlybWNXaGZaYXpwZllQWmRYbV9yUlEyV19hTGR4NWhPWXNPSWZId3hicUh6V3VWZllsaVhPWkp0YmxadHc?oc=5",
+      "data": "2026-11-25T20:32:23"
     },
     {
       "titulo": "Semasa e CDL lançam iniciativa que transforma embalagem de supermercado em incentivo à reciclagem em Lages",
@@ -75,10 +81,28 @@
       "data": "2026-11-18T08:00:00"
     },
     {
+      "titulo": "STF mantém suspensão da lei das sacolas plásticas em Salvador",
+      "dominio": "bahia.ba",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV19WbThZcHdpU0E1UTljN210RGdOTHZjT1NCMF9rek5LNUZFTDZRQ1JXQkwxbXM1Y3JBeHBFbmpMX2pMTlBZWmd2MmJ1R3N0ODZzMER0UzJaNXR3ZnR1ek5JcV80cUI5RS1BeWRkV3VvQjh3MkxtYnFMOFdUMGxBd3ZJdTRMeVVTQWUzQjRBTWM?oc=5",
+      "data": "2026-11-17T16:39:38"
+    },
+    {
       "titulo": "Novo projeto em Salvador quer proibir cobrança por sacolas em supermercados e lojas",
       "dominio": "faroldabahia.com.br",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNXF2ZW03OXJDZUp4VHljMzVWTEg3NkJHblphQlhqYlhEQTJJa2VhOVhHRlV3V2xEWHk4N1ZLTGZTUHJBaVI0UFg1cmMySlRPcjdmZllRcFo4VU5tZGNaSDdYeEdTM25SRER4OTJQbEtMRmhPaTVZdG9NNlVHVHk1U0VRcldZNk5zaGhSRS1Qczluc1VGa25aSVhJbEhQRGZ2WFVORVpHWG5xbXJfV0U5Ym5HbkZNSkJWVk9MMFRnV2M?oc=5",
       "data": "2026-11-16T20:08:19"
+    },
+    {
+      "titulo": "PROJETO QUER PROIBIR COBRANÇA POR SACOLAS PLÁSTICAS EM SALVADOR",
+      "dominio": "bahiaeconomica.com.br",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMTNUMGV0QjcxaG95NXJVZ1NlLUs4aHJEOFZaV21tckxBcXhTc1plZm5xMmxMQVAwNXhfcWYtWllRZzFDdnIteVJPaDBVanRaSVdBaFFDWWphcmg5OWluSVVYc3lHaWMyX1dfdktJUk53Y3ZUY0d6MTdxT2NYYTF3VGtmTHFOQmF2SFp6SEFfOUVZR3p6Q245NG5NbmNBeWo3bEZuZEhyZms0MXNLUHc?oc=5",
+      "data": "2026-11-16T20:02:46"
+    },
+    {
+      "titulo": "Sacolas gratuitas? Projeto quer acabar com cobrança em Salvador",
+      "dominio": "bahia.ba",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV3lsaXpPQ3IyTFdmWG5YMEl6RXVJMVRfQ09YcnhzLVZ3TnZnZ1BDSjRKNjd1SUVSNC1CUHhhenAyQkN5R25iZUZySGR6ZVpNengtbzRRV1JJd2EzUDdNd2d5dF9td3JoLU1VZ3JJaDZ5c1JGR2sxY2hMTkRwMVNmS29fWWpmX0lXZEpQOWJVZThKM1U?oc=5",
+      "data": "2026-11-16T14:00:58"
     },
     {
       "titulo": "Sacolas plásticas em Salvador podem voltar a ser gratuitas com novo projeto de lei",
@@ -115,6 +139,18 @@
       "dominio": "lsmnoticias.com.br",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOXA0eEdHR2t2NGdITmdTN2g2LTdfTVN3R3F2aGx4WnRMMlJ4UmNxbmFWZGpCQmM0NUVKZWs3aTAySGw5eDdKQmdLVkc1ZVZ3b25ack9kOHZpNmxiRWduMUE4YkwzbHJUWld1eTd3QkdTRVk3N0h5eS0tOEFUYVh1UXY3Q0JKdFdVZUZDRlFqeVF4SGM3akdoczhqaWJQZmpXS056RWJhTERNNHRRQXR1Xw?oc=5",
       "data": "2026-11-09T08:00:00"
+    },
+    {
+      "titulo": "Lei municipal que flexibilizou regras sobre sacolas plásticas é inconstitucional",
+      "dominio": "conjur.com.br",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV0psX0htOVN2YW5rSm9vclVKaWxBVmkyeU5DVlBDaUhDTklRYXdBajlJb3l6dGI5dUV5dkRudUNXV2JIQ1ZIX0FXT0V5WVlUNHB5MTJ3dkJ4ZXdLaE5zY245QnNCTDM0Tl8zbHd5eXppR3FRc1dMYW55aDloSGFwUTRNRmNhY0E3UjluRlo3eDFYbS1WdVFNWlBDd0hOOVlUQ2hmUWc3LUJrbFpOUlo1RWJnN1VNQQ?oc=5",
+      "data": "2026-11-09T08:00:00"
+    },
+    {
+      "titulo": "Após repercussão, Americanas suspende cobrança por sacolas plásticas no RS",
+      "dominio": "gauchazh.clicrbs.com.br",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQnpHQ2t3SUZrcWhiN0Jhemg1ZkNDSWpfVzZ0RE03OFlacFBDM2xhWDNmVzlGcHhFS0FPSHRjRlNDX29qM09sMEZ2WUVfYUExR2E3RDhxdXlJNzNlbHhuMk1yOFp5VmZibEkzZUZUZmxaRG9NZ21sRnFPV2xFTF9HdzZDQXRpeUY0c3BVTTIxeml3b3M4NWZSTTlhWndLdmhHTmFub3MtZExmcWZTbGVsSm8tY2Z2ZVdTamZlSkJfT0pQOUpfdUxlT0ktQ1pTVVRRZWdFeUY3Q0lINF93a1RRV3M1cHBzb2dtMnVkNVVmenJSbjYwbUUyZndPclFLVWc?oc=5",
+      "data": "2026-11-06T08:00:00"
     },
     {
       "titulo": "Além das sacolinhas, outras embalagens de plástico encontradas nos mercados também poluem",
@@ -157,18 +193,6 @@
       "dominio": "instagram.com",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3THlReE1ISThWSzdPQUVUQi0zODF3X25GclRyZGd2VkhBZXhkWjAtdE5Hb1lBcjZncWQtVVdFQU5UVGUxeDQtT2toemdyem9wN1E?oc=5",
       "data": "2026-10-13T07:00:00"
-    },
-    {
-      "titulo": "“Atrapalhante do mês”: Gato adotado assume posto no caixa de mercado e retirada de sacolas vira 'missão impossível'",
-      "dominio": "amomeupet.org",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSTJJNnRULUR4WV9XODBodERmSUNDZjdVUldIaFM3SVVtNUwySDJmaEQ0ZlFPcUVEX0x0LVhCclVfNkdEZ29ISG5BWlJYNmJ2NGhwdWhQM08zWDczcWYyM2x1eUlienJ2d0dsRmxTUjhPTXVsbHF1cVVEZEVxS1FCQ19EOG9ZX2lIYU5YLTNTV1ZnUUhOVXowWGFDNHNNWUQ5QzgxbHlSVW9QYXdjVzJyWm5HWEpxVERPTWNjdzd2U3JELXNiQ280bURXbEhtNTZWbDdXTmtuNmk4YVZPX1h2MTA4ZXFUd9IB6wFBVV95cUxPZ09kT1IzdFZncXdjRkI0STI1c0puQzUxMWYzNTFBQkh0QS0xczVCV0I0Yk9Dck15U1AxSXczVFY0RTNNanlhTGd1ZFM5VlhIaFlWYXcwUUM1VDZuSDRXU2FFNTdSYVBJYm5GQVZ1VU9zdDR6ZHNpNHVEOHM5Y0NNSTlta09ORTQ2MzRyRTdUT3pfNzByUkZsMmc3azl0dEs1SmVMV2hIZHoyc2dpTmpYU2RJRjFwLXVuS2xMTmxDUFhMSV9pcDRlV05OMUVHNmE0Vm1sYjFwb1VvVlBRUW9NemNFRU1ScDVWb200?oc=5",
-      "data": "2026-10-13T07:00:00"
-    },
-    {
-      "titulo": "Em 2003, só 2,5% das embalagens de requeijão eram de plástico, segundo pesquisa citada pela Gazeta do Povo, e hoje um jogo de 7 copos da Nestlé com Turma da Mônica e Disney está anunciado por R$ 260 no Enjoei",
-      "dominio": "correiobraziliense.com.br",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNTnFKNkNvX0djWjBkQTBMcWZuSmdiUFJMVmdESHpjcGdpYVVfNldoQnR1V0RmTlNadUxONWFyUDFub1oyTVdRQzZQTGNNaURoLWtpLW4wcV8xVGY0bHBXZWNzSE5ybHM3S0Zlam1ubkxjUTAtWDl2dll5YnlaMGJTc2tpY1RSMUI0eGw2SUhrN0xoWTAwaE9RQUtHMVNveUw0anNXS3NLX3p0aGhHNV9ZRm1wSmE3RE42TTltWThsX3hkcnVqblQ2c3FlTkN5a0FaRTlRREZyZ0VjTE0zeFZDWFpLWUpWV1NqTHB1VFlvc0RLQW9KZUV1aUNGUHg3R2ZwN0k0Z19zZDhkRVZMRFFQV0tkN2VVak0tT0dlVUhhX3ZSQlZCdUpXZGR2R1Z1VmYyN1RVSl91aUF0dXIwR1hIaXkxcVZsdEd3TXpPNzJpSVd0UzdBOXpJVXNlN3hFbW8?oc=5",
-      "data": "2026-10-09T07:00:00"
     },
     {
       "titulo": "A embalagem flexível é vilã ou aliada da sustentabilidade?",

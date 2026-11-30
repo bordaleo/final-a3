@@ -1,6 +1,11 @@
 import { useEffect, useState } from "react";
 import Hero from "./components/Hero.jsx";
 import Icone from "./components/Icone.jsx";
+import MarcaLogo from "./components/MarcaLogo.jsx";
+import { lerSessao, rotaInicial, sair } from "./auth.js";
+import Admin from "./paginas/Admin.jsx";
+import Entrar from "./paginas/Entrar.jsx";
+import Landing from "./paginas/Landing.jsx";
 import VisaoGeral from "./telas/VisaoGeral.jsx";
 import Riscos from "./telas/Riscos.jsx";
 import Normas from "./telas/Normas.jsx";
@@ -8,6 +13,7 @@ import Reputacao from "./telas/Reputacao.jsx";
 import Relatorio from "./telas/Relatorio.jsx";
 import Metodologia from "./telas/Metodologia.jsx";
 
+/** Telas da área do cliente (exigem login). */
 const TELAS = [
   {
     id: "visao-geral",
@@ -37,9 +43,8 @@ const TELAS = [
   },
   {
     id: "reputacao",
-    rotulo: "Reputação (API GDELT)",
+    rotulo: "Reputação",
     nome: "Reputação",
-    fonte: "API GDELT",
     icone: "jornal",
     titulo: "Reputação na imprensa",
     subtitulo: "Tom e volume das notícias sobre plástico no varejo ao longo do último mês.",
@@ -65,40 +70,17 @@ const TELAS = [
   },
 ];
 
-/** Marca do logo: radar estilizado dentro de um quadrado arredondado verde. */
-function MarcaLogo() {
-  return (
-    <span className="logo-marca" aria-hidden="true">
-      <svg viewBox="0 0 40 40" width="40" height="40">
-        <defs>
-          <linearGradient id="logo-grad" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stopColor="#3fd47f" />
-            <stop offset="1" stopColor="#0f7a3b" />
-          </linearGradient>
-        </defs>
-        <rect width="40" height="40" rx="12" fill="url(#logo-grad)" />
-        <g fill="none" stroke="#fff" strokeWidth="1.6" strokeOpacity="0.55">
-          <circle cx="20" cy="21" r="12" />
-          <circle cx="20" cy="21" r="7" />
-        </g>
-        <path d="M20 21 31 14.5A12.8 12.8 0 0 1 32.6 21Z" fill="#fff" fillOpacity="0.35" />
-        <path d="M20 21 31 14.5" stroke="#fff" strokeWidth="2" strokeLinecap="round" />
-        <circle cx="20" cy="21" r="2.4" fill="#fff" />
-        <circle cx="13.5" cy="15" r="1.7" fill="#d7f7e3" />
-      </svg>
-    </span>
-  );
+/** Rota atual, sem o "#" e sem parâmetros (ex.: "#entrar?auto" vira "entrar"). */
+function rotaDoHash() {
+  return window.location.hash.replace("#", "").split("?")[0];
 }
 
-function telaDoHash() {
-  const id = window.location.hash.replace("#", "");
-  return TELAS.some((t) => t.id === id) ? id : TELAS[0].id;
-}
+/* ------------------------------ Área do cliente ------------------------------ */
 
-export default function App() {
-  const [telaId, setTelaId] = useState(telaDoHash);
+function Painel({ tela, sessao, onSair }) {
   const [menuAberto, setMenuAberto] = useState(false);
   const [rolou, setRolou] = useState(false);
+  const { Componente } = tela;
 
   useEffect(() => {
     const aoRolar = () => setRolou(window.scrollY > 8);
@@ -108,19 +90,8 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    const aoMudar = () => {
-      setTelaId(telaDoHash());
-      setMenuAberto(false);
-      window.scrollTo({ top: 0 });
-    };
-    window.addEventListener("hashchange", aoMudar);
-    return () => window.removeEventListener("hashchange", aoMudar);
-  }, []);
-
-  const tela = TELAS.find((t) => t.id === telaId);
-  const { Componente } = tela;
-
-  useEffect(() => {
+    setMenuAberto(false);
+    window.scrollTo({ top: 0 });
     document.title = `${tela.titulo} - EcoRadar`;
   }, [tela]);
 
@@ -128,7 +99,7 @@ export default function App() {
     <div className="app">
       <header className={`topo sem-impressao ${rolou ? "topo-rolou" : ""}`}>
         <div className="topo-int">
-          <a className="logo" href="#visao-geral" aria-label="EcoRadar - Inteligência socioambiental - início">
+          <a className="logo" href="#visao-geral" aria-label="EcoRadar - Inteligência socioambiental - início do painel">
             <MarcaLogo />
             <span className="logo-textos">
               <span className="logo-nome">
@@ -154,8 +125,8 @@ export default function App() {
               <a
                 key={t.id}
                 href={`#${t.id}`}
-                className={t.id === telaId ? "ativo" : ""}
-                aria-current={t.id === telaId ? "page" : undefined}
+                className={t.id === tela.id ? "ativo" : ""}
+                aria-current={t.id === tela.id ? "page" : undefined}
                 aria-label={t.rotulo}
               >
                 <Icone nome={t.icone} tamanho={16} />
@@ -163,7 +134,22 @@ export default function App() {
                 {t.fonte && <span className="menu-fonte">{t.fonte}</span>}
               </a>
             ))}
+            <button type="button" className="menu-sair" onClick={onSair}>
+              <Icone nome="sair" tamanho={16} />
+              <span>Sair</span>
+            </button>
           </nav>
+
+          <div className="conta" title={`${sessao.empresa} · Plano ${sessao.plano}`}>
+            <span className="conta-avatar" aria-hidden="true">{sessao.empresa.slice(0, 1)}</span>
+            <span className="conta-textos">
+              <strong>{sessao.empresa}</strong>
+              <small>Plano {sessao.plano}</small>
+            </span>
+            <button type="button" className="conta-sair" onClick={onSair} aria-label="Sair da conta" title="Sair">
+              <Icone nome="sair" tamanho={16} />
+            </button>
+          </div>
         </div>
       </header>
 
@@ -192,7 +178,10 @@ export default function App() {
           <span>
             <strong>EcoRadar</strong> &middot; Trabalho A3 &middot; Inovação, Sustentabilidade e Competitividade Empresarial
           </span>
-          <span>Dados internos simulados. Normas: Câmara dos Deputados. Reputação: GDELT.</span>
+          <span>
+            Dados internos simulados. Normas: Câmara dos Deputados. Reputação: GDELT / Google Notícias.{" "}
+            <a href="#inicio" className="rodape-link">Voltar ao site</a>
+          </span>
         </div>
       </footer>
 
@@ -206,4 +195,60 @@ export default function App() {
       </button>
     </div>
   );
+}
+
+/* ------------------------------ Roteador ------------------------------ */
+
+export default function App() {
+  const [rota, setRota] = useState(rotaDoHash);
+  const [sessao, setSessao] = useState(lerSessao);
+
+  useEffect(() => {
+    const aoMudar = () => {
+      setRota(rotaDoHash());
+      if (!TELAS.some((t) => t.id === rotaDoHash())) window.scrollTo({ top: 0 });
+    };
+    window.addEventListener("hashchange", aoMudar);
+    return () => window.removeEventListener("hashchange", aoMudar);
+  }, []);
+
+  const tela = TELAS.find((t) => t.id === rota);
+  const ehAdmin = sessao?.perfil === "admin";
+  const protegida = Boolean(tela) || rota === "admin";
+  const precisaLogin = protegida && !sessao;
+  const jaLogadoNoLogin = rota === "entrar" && sessao;
+  // Cada perfil só acessa a sua área: o cliente não abre #admin e o operador não abre o painel do cliente.
+  const perfilErrado = Boolean(sessao) && ((rota === "admin" && !ehAdmin) || (Boolean(tela) && ehAdmin));
+
+  // Redirecionamentos: sem login vai para o login; login já feito vai para a área do perfil.
+  useEffect(() => {
+    if (precisaLogin) window.location.replace("#entrar");
+    else if (perfilErrado) window.location.replace(`#${rotaInicial(sessao)}`);
+    else if (jaLogadoNoLogin && rotaDoHash() === "entrar" && !window.location.hash.includes("auto")) window.location.replace(`#${rotaInicial(sessao)}`);
+  }, [precisaLogin, perfilErrado, jaLogadoNoLogin, sessao]);
+
+  const aoSair = () => {
+    sair();
+    setSessao(null);
+    window.location.hash = "inicio";
+  };
+
+  if (rota === "admin" && ehAdmin) return <Admin sessao={sessao} onSair={aoSair} />;
+  if (tela && sessao && !ehAdmin) return <Painel tela={tela} sessao={sessao} onSair={aoSair} />;
+
+  if (rota === "entrar" || precisaLogin) {
+    return (
+      <Entrar
+        onEntrar={(s) => {
+          setSessao(s);
+          // Atalho de demonstração: "#entrar?auto&destino=riscos" abre direto a tela pedida.
+          const destino = /destino=([\w-]+)/.exec(window.location.hash)?.[1];
+          const permitido = destino && s.perfil !== "admin" && TELAS.some((t) => t.id === destino);
+          window.location.hash = permitido ? destino : rotaInicial(s);
+        }}
+      />
+    );
+  }
+
+  return <Landing />;
 }

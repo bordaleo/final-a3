@@ -116,6 +116,12 @@ const ICONES = {
       <path d="M6 14h12v8H6z" />
     </>
   ),
+  sair: (
+    <>
+      <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+      <path d="m16 17 5-5-5-5M21 12H9" />
+    </>
+  ),
   seta: <path d="m6 9 6 6 6-6" />,
   setaCima: <path d="m5 12 7-7 7 7M12 19V5" />,
   menu: <path d="M4 6h16M4 12h16M4 18h16" />,

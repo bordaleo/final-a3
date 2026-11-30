@@ -187,7 +187,7 @@ function idadeDaColeta(iso) {
   return horas < 48 ? `${horas} h` : `${Math.round(horas / 24)} dias`;
 }
 
-function SaudeDasFontes({ dados, latenciaMs }) {
+export function SaudeDasFontes({ dados, latenciaMs }) {
   const comDados = dados.fontes.filter((f) => f.estado !== "sem dados").length;
   return (
     <>
@@ -243,7 +243,7 @@ function SaudeDasFontes({ dados, latenciaMs }) {
   );
 }
 
-function useLatencia(url) {
+export function useLatencia(url) {
   const [ms, setMs] = useState(null);
   useEffect(() => {
     let ativo = true;

@@ -170,6 +170,9 @@ TERMOS_RELEVANTES = [
 TERMOS_PENALIZADOS = [
     ("vigilan", 2.0), ("condutor", 2.0), ("portaria", 2.0), ("profissional", 1.0),
     ("tabac", 3.0), ("fumigen", 3.0),  # advertências em maços de cigarro: "embalagem", mas outro assunto
+    # Projetos sobre aterros, áreas contaminadas ou fauna citam a PNRS, mas não tratam de embalagens no varejo.
+    ("brownfield", 3.0), ("areas orfas", 3.0), ("fauna", 3.0), ("preservacao permanente", 3.0),
+    ("aterros sanitarios", 1.5),
 ]
 PESO_MAXIMO = 6.0
 

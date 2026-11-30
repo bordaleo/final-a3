@@ -174,3 +174,16 @@ dos títulos. Se a GDELT voltar a funcionar, ela volta a ser a fonte principal.
   `radar/indicadores.py` (`LIMITES`); impactos e textos dos riscos em `radar/regras.py`. Tudo pode ser ajustado.
 - Os indicadores de exposição regulatória e de risco reputacional são da **rede** (vêm de APIs públicas) e
   não mudam com o filtro de unidade.
+
+## Site público e login de demonstração
+
+- #inicio: landing page de venda (problema, como funciona, recursos, planos, FAQ, contato).
+- #entrar: login. Conta de demonstração: **demo@ecoradar.com.br** / **ecoradar2026** (atalho: #entrar?auto).
+- Após entrar, abre a área do cliente (#visao-geral, #riscos, ...). Rotas do painel sem sessão redirecionam ao login; Sair volta ao site.
+- O login é só demonstração (sessionStorage, sem autenticação real). Os preços dos planos são ilustrativos.
+
+### Área do operador (admin)
+
+- Conta: **admin@ecoradar.com.br** / **admin2026** (atalho: #entrar?auto=admin). Abre #admin.
+- Mostra clientes, unidades, MRR, receita por plano, lista filtrável de clientes e saúde das fontes (/api/status).
+- Os clientes são fictícios (rontend/src/dadosAdmin.js). Cada perfil só acessa a sua área: o cliente não abre #admin e o admin não abre o painel do cliente.
